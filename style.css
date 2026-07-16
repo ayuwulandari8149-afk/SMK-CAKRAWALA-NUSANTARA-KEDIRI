@@ -1,0 +1,512 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+body{
+    background:#08111f;
+    color:#eaf6ff;
+}
+
+
+/* HEADER */
+
+.header{
+
+    width:90%;
+    margin:20px auto;
+    padding:20px 35px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:#101d33;
+    border-radius:20px;
+
+    border:1px solid #1c8cff;
+
+}
+
+
+
+.brand{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+
+
+.brand span{
+
+    background:#00c6ff;
+    color:#08111f;
+
+    padding:12px;
+    border-radius:12px;
+
+    font-weight:bold;
+
+}
+
+
+
+.brand h2{
+
+    font-size:20px;
+
+}
+
+
+
+
+nav a{
+
+    color:white;
+    text-decoration:none;
+
+    margin-left:25px;
+
+    transition:.3s;
+
+}
+
+
+
+nav a:hover{
+
+    color:#00c6ff;
+
+}
+
+
+
+
+
+/* HERO */
+
+.hero{
+
+    width:90%;
+    margin:60px auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+}
+
+
+
+.hero-left{
+
+    width:55%;
+
+}
+
+
+
+.small{
+
+    color:#00c6ff;
+    letter-spacing:3px;
+
+}
+
+
+
+.hero h1{
+
+    font-size:55px;
+    margin:20px 0;
+
+}
+
+
+
+.hero p{
+
+    font-size:18px;
+    line-height:1.7;
+
+}
+
+
+
+
+button{
+
+    margin-top:25px;
+
+    padding:14px 35px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#00c6ff;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+
+
+button:hover{
+
+    background:white;
+
+}
+
+
+
+
+.box-tech{
+
+    width:280px;
+    height:280px;
+
+    background:
+    linear-gradient(135deg,#00c6ff,#006eff);
+
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:#08111f;
+
+    font-size:25px;
+
+}
+
+
+
+
+
+
+/* STATISTIK */
+
+
+.stats{
+
+    width:90%;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-around;
+
+    background:#101d33;
+
+    padding:40px;
+
+    border-radius:25px;
+
+}
+
+
+
+.stats h1{
+
+    color:#00c6ff;
+    font-size:45px;
+
+}
+
+
+
+
+
+
+
+/* ABOUT */
+
+.about{
+
+    width:90%;
+    margin:70px auto;
+
+}
+
+
+
+.about h2{
+
+    text-align:center;
+
+    font-size:35px;
+
+}
+
+
+
+
+.line{
+
+    margin-top:40px;
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+
+
+.line div{
+
+    flex:1;
+
+    background:#101d33;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    transition:.3s;
+
+}
+
+
+
+.line div:hover{
+
+    transform:translateY(-10px);
+
+    border:1px solid #00c6ff;
+
+}
+
+
+
+.line h3{
+
+    color:#00c6ff;
+
+    font-size:35px;
+
+}
+
+
+
+
+
+
+
+/* QUOTE */
+
+
+.quote{
+
+    width:90%;
+    margin:auto;
+
+    padding:60px;
+
+    text-align:center;
+
+    background:#00c6ff;
+
+    color:#08111f;
+
+    border-radius:30px;
+
+}
+
+
+
+.quote h2{
+
+    font-size:35px;
+
+}
+
+
+
+
+
+
+
+/* PROFIL */
+
+
+.profil-page,
+.kontak{
+
+    width:90%;
+    margin:50px auto;
+
+}
+
+
+
+.judul-halaman{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+}
+
+
+
+.judul-halaman h1{
+
+    font-size:45px;
+
+    color:#00c6ff;
+
+}
+
+
+
+
+
+
+.sejarah{
+
+    display:flex;
+
+    gap:40px;
+
+    background:#101d33;
+
+    padding:40px;
+
+    border-radius:25px;
+
+}
+
+
+
+.isi{
+
+    flex:2;
+
+}
+
+
+
+.tahun{
+
+    flex:1;
+
+    background:#00c6ff;
+
+    color:#08111f;
+
+    border-radius:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+
+
+
+.visi-misi{
+
+    display:flex;
+
+    gap:30px;
+
+    margin-top:40px;
+
+}
+
+
+
+.visi-misi div{
+
+    flex:1;
+
+    background:#101d33;
+
+    padding:30px;
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+.jurusan-list{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+
+
+.jurusan-list div{
+
+    flex:1;
+
+    background:#101d33;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    font-size:30px;
+
+}
+
+
+
+
+
+
+
+
+/* KONTAK */
+
+
+.kontak-area{
+
+    display:flex;
+
+    gap:30px;
+
+}
+
+
+.logo-sekolah {
+    width: 250px;
+    height: 250px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 120px;
+    margin: auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
